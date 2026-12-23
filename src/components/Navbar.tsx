@@ -88,7 +88,7 @@ export function Navbar({ hiddenSections = [] }: { hiddenSections?: string[] }) {
           Saurabh Kumar
         </a>
 
-        {/* Desktop links */}
+        {/* Desktop linkss */}
         <ul className="hidden items-center gap-1 md:flex">
           {visibleNavLinks.map((link) => {
             const isActive = activeId === link.id;
