@@ -111,7 +111,7 @@ export const personalInfo = {
     duration: "2022 – 2026",
   },
   social: {
-    github: "https://github.com/saurabhiiitg062",
+    github: "https://github.com/saurabhiiitg",
     linkedin: "https://www.linkedin.com/in/saurabh6243/",
     leetcode: "https://leetcode.com/u/saurabh4362/",
     codeforces: "https://codeforces.com/profile/saurabh4362",
