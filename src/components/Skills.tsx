@@ -9,6 +9,7 @@ import {
 } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
 import { SectionCustomTabs } from "./SectionCustomTabs";
+//a
 
 export function Skills({
   categories = defaultSkillCategories,
