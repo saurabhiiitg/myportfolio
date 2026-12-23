@@ -190,22 +190,7 @@ export const experiences: ExperienceItem[] = [
       "Implemented Human-in-the-Loop workflows and multi-provider LLM support across OpenAI, Gemini, and Anthropic.",
     ],
   },
-  {
-    id: "bluestock",
-    company: "Bluestock Fintech",
-    monogram: "BF",
-    role: "Software Development Intern",
-    kind: "work",
-    duration: "May 2025 – June 2025",
-    location: "Remote",
-    accent: "from-indigo-500 to-violet-500",
-    responsibilities: [
-      "Developed a MERN-stack IPO platform with dedicated Admin and Client dashboards.",
-      "Designed REST APIs using Node.js, Express.js, and MongoDB.",
-      "Implemented authentication, role-based access, and IPO management modules.",
-      "Improved API reliability through comprehensive Postman testing and debugging.",
-    ],
-  },
+  
 ];
 
 export const featuredProjects: ProjectItem[] = [
