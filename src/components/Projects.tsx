@@ -355,7 +355,7 @@ export function Projects({
         ) : null}
 
         <div className="mt-6">
-        {/* Filter pills + Search/Language/Sort dropdowns (shown on default tab) */}
+        {/* Filter pills + Search/Language/Sort dropdowns (shown on default taab) */}
         {!activeCustomTab ? (
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           {/* Category pills (like reference screenshot) */}
