@@ -117,8 +117,12 @@ create table if not exists portfolio_section_custom_tab_items (
 
 create table if not exists portfolio_settings (
   id integer primary key default 1,
-  hidden_sections text[] not null default '{}'
+  hidden_sections text[] not null default '{}',
+  admin_secret_code text not null default 'saurabh-admin-2026'
 );
+
+alter table portfolio_settings
+  add column if not exists admin_secret_code text not null default 'saurabh-admin-2026';
 
 -- Lock down direct public/anon access; server routes use service_role key
 alter table portfolio_profile enable row level security;

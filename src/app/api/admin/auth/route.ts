@@ -3,6 +3,7 @@ import {
   ADMIN_COOKIE_MAX_AGE,
   ADMIN_COOKIE_NAME,
   createAdminSessionToken,
+  getAdminSecretCode,
   isAdminAuthenticated,
   verifySecretCode,
 } from "@/lib/admin-auth";
@@ -17,21 +18,25 @@ export async function POST(request: Request) {
     const body = (await request.json()) as { code?: string };
     const code = body.code?.trim() || "";
 
-    if (!process.env.ADMIN_SECRET_CODE?.trim()) {
+    const configuredCode = await getAdminSecretCode();
+    if (!configuredCode) {
       return NextResponse.json(
-        { error: "ADMIN_SECRET_CODE is not configured on the server." },
+        {
+          error:
+            "Admin secret code is not configured. Ensure Supabase is connected and portfolio_settings table exists.",
+        },
         { status: 500 }
       );
     }
 
-    if (!code || !verifySecretCode(code)) {
+    if (!code || !(await verifySecretCode(code))) {
       return NextResponse.json(
         { error: "Invalid secret code." },
         { status: 401 }
       );
     }
 
-    const token = createAdminSessionToken();
+    const token = await createAdminSessionToken();
     if (!token) {
       return NextResponse.json(
         { error: "Unable to create session." },
