@@ -85,7 +85,7 @@ export function Navbar({ hiddenSections = [] }: { hiddenSections?: string[] }) {
           href="#home"
           className="text-sm font-bold tracking-tight text-neutral-900 dark:text-white"
         >
-          saurabh.dev
+          Saurabh Kumar
         </a>
 
         {/* Desktop links */}
